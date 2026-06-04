@@ -1,0 +1,130 @@
+.item {
+  display: flex;
+  align-items: center;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--color-border);
+  gap: 12px;
+  transition: background var(--transition);
+  min-height: 56px;
+}
+
+.item:last-child {
+  border-bottom: none;
+}
+
+.item:hover {
+  background: var(--color-surface-alt);
+}
+
+.item:hover .actions {
+  opacity: 1;
+}
+
+.completed .text {
+  text-decoration: line-through;
+  color: var(--color-text-muted);
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+  border-radius: var(--radius-full);
+  border: 2px solid var(--color-border);
+  background: var(--color-surface);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: border-color var(--transition), background var(--transition);
+  color: #fff;
+}
+
+.checkbox:hover {
+  border-color: var(--color-primary);
+}
+
+.checkboxChecked {
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+
+.text {
+  flex: 1;
+  font-size: 1rem;
+  color: var(--color-text-primary);
+  line-height: 1.5;
+  cursor: default;
+  word-break: break-word;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  opacity: 0;
+  transition: opacity var(--transition);
+}
+
+.editArea {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.editInput {
+  flex: 1;
+  border: 1.5px solid var(--color-border-focus);
+  border-radius: var(--radius-sm);
+  padding: 6px 10px;
+  font-size: 1rem;
+  color: var(--color-text-primary);
+  outline: none;
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+  background: var(--color-surface);
+}
+
+.actionBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: var(--radius-sm);
+  transition: background var(--transition), color var(--transition);
+  flex-shrink: 0;
+}
+
+.editBtn {
+  color: var(--color-text-secondary);
+}
+
+.editBtn:hover {
+  background: var(--color-primary-light);
+  color: var(--color-primary);
+}
+
+.deleteBtn {
+  color: var(--color-text-muted);
+}
+
+.deleteBtn:hover {
+  background: #fee2e2;
+  color: var(--color-danger);
+}
+
+.saveBtn {
+  color: var(--color-success);
+}
+
+.saveBtn:hover {
+  background: #dcfce7;
+}
+
+.cancelBtn {
+  color: var(--color-text-muted);
+}
+
+.cancelBtn:hover {
+  background: #fee2e2;
+  color: var(--color-danger);
+}
